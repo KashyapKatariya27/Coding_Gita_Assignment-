@@ -16,3 +16,5 @@ if (present == true) {
 } else {
     console.log("Student is Absent");
 }
+
+
