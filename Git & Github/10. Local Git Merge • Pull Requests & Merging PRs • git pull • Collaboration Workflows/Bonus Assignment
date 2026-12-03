@@ -1,0 +1,15 @@
+### Bonus Assignment – Mini Collaboration Simulation (Optional)
+
+**Goal:** Simulate a small team workflow (can be done alone with two clones or with a classmate).
+
+1. Person A (or Clone A): Create branch `feature-A`, add a file, push, open PR.
+2. Person B (or Clone B): Create branch `feature-B`, add a different file, push, open another PR.
+3. Merge both PRs on GitHub (one after another).
+4. Both persons run `git checkout main && git pull` and confirm both files are present.
+5. Write 2–3 lines about what you observed when pulling after multiple merges.
+
+**Submit (optional):** Short note + screenshots of both merged PRs and final `git log --oneline`.
+
+---
+
+**Answer**
