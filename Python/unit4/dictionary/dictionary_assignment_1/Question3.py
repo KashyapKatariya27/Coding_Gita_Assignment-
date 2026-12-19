@@ -1,6 +1,6 @@
 my_dict = {}
 
-num - int(input("How many key, value pair do you want to enter? "))
+num = int(input("How many key, value pair do you want to enter? "))
 
 for i in range(num):
     key = input(f"Enter Your {i+1} key = ")
